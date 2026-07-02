@@ -3,24 +3,32 @@
   "WorkspaceRootPath": "E:\\AAA\\project\\Game\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|E:\\AAA\\project\\Game\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|E:\\AAA\\project\\Game\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|solutionrelative:Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|E:\\AAA\\project\\Game\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|solutionrelative:Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|E:\\AAA\\project\\Game\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|solutionrelative:Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|E:\\AAA\\project\\Game\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|solutionrelative:Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|E:\\AAA\\project\\Game\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|solutionrelative:Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|E:\\AAA\\project\\Game\\GameScene.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|solutionrelative:GameScene.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|E:\\AAA\\project\\Game\\GameScene.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|solutionrelative:GameScene.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|E:\\AAA\\project\\Game\\HomeScene.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|solutionrelative:HomeScene.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|E:\\AAA\\project\\Game\\HomeScene.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|solutionrelative:HomeScene.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|E:\\AAA\\project\\Game\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0DEBB465-52AF-47AF-911F-29EE8234C40B}|Game.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,67 +38,97 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "Player.cpp",
               "DocumentMoniker": "E:\\AAA\\project\\Game\\Player.cpp",
               "RelativeDocumentMoniker": "Player.cpp",
               "ToolTip": "E:\\AAA\\project\\Game\\Player.cpp",
               "RelativeToolTip": "Player.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAAHYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-06-19T06:08:02.808Z"
+              "WhenOpened": "2026-07-02T09:24:44.718Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "Player.h",
               "DocumentMoniker": "E:\\AAA\\project\\Game\\Player.h",
               "RelativeDocumentMoniker": "Player.h",
               "ToolTip": "E:\\AAA\\project\\Game\\Player.h",
               "RelativeToolTip": "Player.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAADwvwUAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-06-19T06:07:37.428Z"
+              "WhenOpened": "2026-07-02T07:20:48.017Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Game.cpp",
-              "DocumentMoniker": "E:\\AAA\\project\\Game\\Game.cpp",
-              "RelativeDocumentMoniker": "Game.cpp",
-              "ToolTip": "E:\\AAA\\project\\Game\\Game.cpp",
-              "RelativeToolTip": "Game.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Title": "GameScene.cpp",
+              "DocumentMoniker": "E:\\AAA\\project\\Game\\GameScene.cpp",
+              "RelativeDocumentMoniker": "GameScene.cpp",
+              "ToolTip": "E:\\AAA\\project\\Game\\GameScene.cpp",
+              "RelativeToolTip": "GameScene.cpp",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAjwBUAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-06-19T06:05:10.265Z"
+              "WhenOpened": "2026-07-02T06:44:02.703Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Game.h",
-              "DocumentMoniker": "E:\\AAA\\project\\Game\\Game.h",
-              "RelativeDocumentMoniker": "Game.h",
-              "ToolTip": "E:\\AAA\\project\\Game\\Game.h",
-              "RelativeToolTip": "Game.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "GameScene.h",
+              "DocumentMoniker": "E:\\AAA\\project\\Game\\GameScene.h",
+              "RelativeDocumentMoniker": "GameScene.h",
+              "ToolTip": "E:\\AAA\\project\\Game\\GameScene.h",
+              "RelativeToolTip": "GameScene.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-06-19T06:04:04.48Z"
+              "WhenOpened": "2026-07-02T06:41:57.353Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
+              "Title": "HomeScene.cpp",
+              "DocumentMoniker": "E:\\AAA\\project\\Game\\HomeScene.cpp",
+              "RelativeDocumentMoniker": "HomeScene.cpp",
+              "ToolTip": "E:\\AAA\\project\\Game\\HomeScene.cpp",
+              "RelativeToolTip": "HomeScene.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-02T06:30:40.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeScene.h",
+              "DocumentMoniker": "E:\\AAA\\project\\Game\\HomeScene.h",
+              "RelativeDocumentMoniker": "HomeScene.h",
+              "ToolTip": "E:\\AAA\\project\\Game\\HomeScene.h",
+              "RelativeToolTip": "HomeScene.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-07-02T06:29:58.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "main.cpp",
               "DocumentMoniker": "E:\\AAA\\project\\Game\\main.cpp",
               "RelativeDocumentMoniker": "main.cpp",
               "ToolTip": "E:\\AAA\\project\\Game\\main.cpp",
               "RelativeToolTip": "main.cpp",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAABkAAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAACYAAAAAAAAAAAAjwCUAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-06-18T09:43:07.239Z",
+              "WhenOpened": "2026-06-29T14:15:48.213Z",
               "EditorCaption": ""
             }
           ]
