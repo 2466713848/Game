@@ -12,8 +12,8 @@ void HomeScene::init(SDL_Renderer* r, ResMgr* res) {
     resMgr->loadText("txt_start", "font_cn", "开始游戏", w);
     resMgr->loadText("txt_quit", "font_cn", "退出游戏", w);
 
-    area[0] = { 480, 100, 160, 60 };
-    area[1] = { 480, 200, 160, 60 };
+    area[0] = { 960, 200, 320, 120 };
+    area[1] = { 960, 400, 320, 120 };
 }
 
 void HomeScene::handleEvent(const SDL_Event& event) {
@@ -56,7 +56,7 @@ Scene* HomeScene::update() {
 void HomeScene::render(SDL_Renderer* r) {
     SDL_RenderClear(r);
 
-    SDL_Rect full = { 0, 0, 640, 360 };
+    SDL_Rect full = { 0, 0, 1280, 720 };
     SDL_RenderCopy(r, resMgr->getTexture("bg_home"), nullptr, &full);
 
     SDL_RenderCopy(r, resMgr->getTexture("txt_start"), nullptr, &area[0]);

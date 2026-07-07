@@ -10,12 +10,14 @@ public:
     void draw(SDL_Renderer* renderer);
     void handleEvent(const SDL_Event& event);
     void update();
+    void setPosition(float px, float py);
+    SDL_Rect getHitbox() const { return hitbox; }
 
 private:
     SDL_Texture* tex = nullptr;
 
-    float x = 320, y = 180;
-    int speed = 2;
+    float x = 640, y = 360;
+    int speed = 4;
 
     // 头部
     SDL_Rect srcHead = { 2, 2, 28, 24 };
@@ -60,7 +62,7 @@ private:
     SDL_Rect dstBody = {};
     SDL_Rect dstHead = {};
 
-    int partW = 32, partH = 32, scale = 2;
+    int partW = 32, partH = 32, scale = 3;
 
     void updateDst();
 
@@ -69,4 +71,8 @@ private:
     // 动画
     int animFrame = 0;
     int animSpeed = 6;       // 每 6 帧切一张
+
+    // 碰撞
+    SDL_Rect hitbox = {};
+    void updateHitbox();
 };

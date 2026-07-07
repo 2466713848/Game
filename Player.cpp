@@ -8,7 +8,7 @@ void Player::init(SDL_Renderer* renderer, ResMgr& resMgr)
     tex = resMgr.loadTexture("tex_cha", "res/image/character/character_001_isaac.png");
 
     int scale = 2;
-    int cx = 320, cy = 180;
+    int cx = 640, cy = 360;
 
     dstBody.w = srcBodyIdle.w * scale;
     dstBody.h = srcBodyIdle.h * scale;
@@ -18,7 +18,7 @@ void Player::init(SDL_Renderer* renderer, ResMgr& resMgr)
     dstHead.w = srcHead.w * scale;
     dstHead.h = srcHead.h * scale;
     dstHead.x = cx - dstHead.w / 2;
-    dstHead.y = cy - dstHead.h + 11;
+    dstHead.y = cy - dstHead.h + 16;
 
     updateDst();
 }
@@ -128,6 +128,19 @@ void Player::update()
     if (moveRight) x += speed;
 
     updateDst();
+    updateHitbox();
+
+    // 墙壁碰撞
+    const int WALL = 160;              // 墙厚
+    const int RW = 1280, RH = 720;   // 房间大小
+
+    if (hitbox.y < WALL)                    y = WALL + (y - hitbox.y);
+    if (hitbox.y + hitbox.h > RH - WALL)    y = (RH - WALL) - (hitbox.y + hitbox.h - y);
+    if (hitbox.x < WALL)                    x = WALL + (x - hitbox.x);
+    if (hitbox.x + hitbox.w > RW - WALL)    x = (RW - WALL) - (hitbox.x + hitbox.w - x);
+
+    updateDst();
+    updateHitbox();
 
     // 动画帧计数
     if (moveUp || moveDown || moveLeft || moveRight)
@@ -146,5 +159,20 @@ void Player::updateDst()
     dstHead.w = srcHead.w * scale;
     dstHead.h = srcHead.h * scale;
     dstHead.x = (int)x - dstHead.w / 2;
-    dstHead.y = dstBody.y - dstHead.h + 11;
+    dstHead.y = dstBody.y - dstHead.h + 16;
+}
+
+void Player::setPosition(float px, float py) {
+    x = px;
+    y = py;
+    updateDst();
+    updateHitbox();
+}
+
+void Player::updateHitbox()
+{
+    hitbox.w = dstBody.w * 0.6f;
+    hitbox.h = dstBody.h * 0.4f;
+    hitbox.x = dstBody.x + (dstBody.w - hitbox.w) / 2;
+    hitbox.y = dstBody.y + dstBody.h - hitbox.h;
 }

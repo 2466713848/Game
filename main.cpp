@@ -14,6 +14,7 @@ using namespace std;
 
 int main(int argc, char* argv[])
 {
+	srand((unsigned)time(nullptr));
 	//初始化窗口
 	SDL_Init(SDL_INIT_VIDEO);
 	// 初始化 SDL_image，支持 png 格式
@@ -25,8 +26,8 @@ int main(int argc, char* argv[])
 		"以撒",	//窗口名
 		SDL_WINDOWPOS_CENTERED,	//窗口左上角：居中
 		SDL_WINDOWPOS_CENTERED,	//窗口右上角：居中
-		640,	//窗口宽度
-		360,	//窗口高度
+		1280,	//窗口宽度
+		720,	//窗口高度
 		SDL_WINDOW_SHOWN	//窗口创建标志位：创建完成后直接显示窗口
 	);
 	auto renderer = SDL_CreateRenderer(window, -1, SDL_RENDERER_ACCELERATED);
