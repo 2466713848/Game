@@ -12,8 +12,10 @@ public:
 private:
     SDL_Renderer* renderer = nullptr;
     ResMgr* resMgr = nullptr;
-    SDL_Rect area[2];
+    SDL_Rect area[3];
     int selected = 0;
     bool doStart = false;
+    bool doContinue = false;
     bool doQuit = false;
+    bool hasSave = false;
 };

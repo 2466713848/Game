@@ -1,0 +1,39 @@
+﻿  GameScene.cpp
+E:\AAA\project\Game\Room.h(25,46): warning C4267: “return”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“GameScene.cpp”)
+  
+E:\AAA\project\Game\GameScene.cpp(174,20): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+E:\AAA\project\Game\GameScene.cpp(174,39): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+E:\AAA\project\Game\GameScene.cpp(182,20): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+E:\AAA\project\Game\GameScene.cpp(190,27): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+E:\AAA\project\Game\GameScene.cpp(190,42): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+E:\AAA\project\Game\GameScene.cpp(198,33): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+  HomeScene.cpp
+E:\AAA\project\Game\Room.h(25,46): warning C4267: “return”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“HomeScene.cpp”)
+  
+  main.cpp
+  Player.cpp
+E:\AAA\project\Game\Room.h(25,46): warning C4267: “return”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“Player.cpp”)
+  
+E:\AAA\project\Game\Player.cpp(158,26): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+E:\AAA\project\Game\Player.cpp(159,26): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+  Projectile.cpp
+  ResMgr.cpp
+  Room.cpp
+E:\AAA\project\Game\Room.h(25,46): warning C4267: “return”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“Room.cpp”)
+  
+E:\AAA\project\Game\Room.cpp(26,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  Enemy.cpp
+  EnemyFactory.cpp
+  SaveManager.cpp
+E:\AAA\project\Game\Room.h(25,46): warning C4267: “return”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“SaveManager.cpp”)
+  
+  正在生成代码
+  Previous IPDB not found, fall back to full compilation.
+  All 726 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  已完成代码的生成
+  Game.vcxproj -> E:\AAA\project\Game\x64\Release\Game.exe

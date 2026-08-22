@@ -2,5 +2,9 @@ E:\AAA\project\Game\GameScene.cpp;E:\AAA\project\Game\Game\x64\Debug\GameScene.o
 E:\AAA\project\Game\HomeScene.cpp;E:\AAA\project\Game\Game\x64\Debug\HomeScene.obj
 E:\AAA\project\Game\main.cpp;E:\AAA\project\Game\Game\x64\Debug\main.obj
 E:\AAA\project\Game\Player.cpp;E:\AAA\project\Game\Game\x64\Debug\Player.obj
+E:\AAA\project\Game\Projectile.cpp;E:\AAA\project\Game\Game\x64\Debug\Projectile.obj
 E:\AAA\project\Game\ResMgr.cpp;E:\AAA\project\Game\Game\x64\Debug\ResMgr.obj
 E:\AAA\project\Game\Room.cpp;E:\AAA\project\Game\Game\x64\Debug\Room.obj
+E:\AAA\project\Game\Enemy.cpp;E:\AAA\project\Game\Game\x64\Debug\Enemy.obj
+E:\AAA\project\Game\EnemyFactory.cpp;E:\AAA\project\Game\Game\x64\Debug\EnemyFactory.obj
+E:\AAA\project\Game\SaveManager.cpp;E:\AAA\project\Game\Game\x64\Debug\SaveManager.obj

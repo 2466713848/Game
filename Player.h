@@ -2,6 +2,7 @@
 
 #include<SDL_image.h>
 #include"ResMgr.h"
+#include"Room.h"
 
 class Player {
 public:
@@ -12,6 +13,10 @@ public:
     void update();
     void setPosition(float px, float py);
     SDL_Rect getHitbox() const { return hitbox; }
+    float getX() const { return x; }
+    float getY() const { return y; }
+    Dir getFacing() const { return facing; }
+    bool isShooting() const { return shootUp || shootDown || shootLeft || shootRight; }
 
 private:
     SDL_Texture* tex = nullptr;
@@ -67,6 +72,8 @@ private:
     void updateDst();
 
     bool moveUp = false, moveDown = false, moveLeft = false, moveRight = false;
+    bool shootUp = false, shootDown = false, shootLeft = false, shootRight = false;
+    Dir facing = Dir::Down;
 
     // 动画
     int animFrame = 0;

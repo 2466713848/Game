@@ -1,0 +1,4 @@
+Total paragraphs: 1
+[0] style=Normal text='个人简历' runs=' |  |  |  |  |  |  |  |  |  | 个 | 人 | 简历 |  | '
+
+Total tables: 0

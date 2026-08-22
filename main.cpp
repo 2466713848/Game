@@ -50,11 +50,14 @@ int main(int argc, char* argv[])
 			if (event.type == SDL_QUIT) {
 				delete current;
 				current = nullptr;
+				break;
 			}
 			else {
 				current->handleEvent(event);
 			}
 		}
+
+		if (!current) break;
 
 		Scene* next = current->update();
 		if (next != current) {

@@ -25,19 +25,22 @@ int Level::countNeighbors(int id) const {
 void Level::generate() {
     int N = rooms.size();
 
-    // ===== 起点 (0, 0) =====
+    //起点
     rooms[0].x = 0;
     rooms[0].y = 0;
     int placed = 1;
 
-    // ===== 扩建至 N 个 =====
+    //扩建至N个
     while (placed < N) {
         // 随机选一个已有房间
         int from = rand() % placed;
 
         // 随机选一个空方向
         Dir dirs[] = { Dir::Up, Dir::Down, Dir::Left, Dir::Right };
-        std::random_shuffle(std::begin(dirs), std::end(dirs));
+        for (int j = 3; j > 0; j--) {
+            int k = rand() % (j + 1);
+            Dir tmp = dirs[j]; dirs[j] = dirs[k]; dirs[k] = tmp;
+        }
 
         for (auto d : dirs) {
             if (rooms[from].neighbor[(int)d] < 0) {
@@ -55,7 +58,7 @@ void Level::generate() {
         }
     }
 
-    // ===== 分类型 =====
+    //分类型
     rooms[0].type = RoomType::Start;
 
     // Boss：离起点最远的房间
@@ -66,20 +69,20 @@ void Level::generate() {
     }
     rooms[farthest].type = RoomType::Boss;
 
-    // 其余：按权重随机
+    // 其余全为战斗房
     for (int i = 1; i < N; i++) {
         if (i == farthest) continue;
-        int r = rand() % 100;
-        if (r < 10)       rooms[i].type = RoomType::Shop;
-        else if (r < 25)  rooms[i].type = RoomType::Treasure;
-        else              rooms[i].type = RoomType::Battle;
+        rooms[i].type = RoomType::Battle;
     }
 
-    // ===== 每个房间 roll 形状 =====
+    //每个房间roll形状
     for (int i = 0; i < N; i++)
         rooms[i].shape = randomRoom();
 }
 
 const RoomNode& Level::getRoom(int id) const {
+    return rooms[id];
+}
+RoomNode& Level::getRoom(int id) {
     return rooms[id];
 }

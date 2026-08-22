@@ -72,5 +72,5 @@ const SDL_Rect FLOOR = { 52, 364, 181, 103 };
 //门
 const SDL_Rect DOOR = { 8, 9, 48, 33 };
 const SDL_Rect DOOR_LEFT = { 19, 64, 12, 22 };
-const SDL_Rect DOOR_RIGHT = { 96, 9, 12, 22 };
-const SDL_Rect DOOR_UNLOCK = { 84, 16, 24, 22 };
+const SDL_Rect DOOR_RIGHT = { 96, 64, 12, 22 };
+const SDL_Rect DOOR_UNLOCK = { 84, 16, 24, 22 };   // 按你素材改坐标
